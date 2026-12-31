@@ -2,8 +2,8 @@ apiVersion: v2
 name: hermes-web-ui
 description: Helm chart for Hermes Web UI (bundles the full Hermes Agent) on Kubernetes
 type: application
-version: 0.1.30
-appVersion: "v1.1.0"
+version: 0.1.31
+appVersion: "v1.1.5"
 keywords:
   - hermes
   - ai-agent
